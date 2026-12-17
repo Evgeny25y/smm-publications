@@ -1,0 +1,21 @@
+{
+  "project": "Сайты для бизнеса — Евгений Ротов",
+  "scope": "Публичный отчёт: только опубликованные материалы и доступные показатели",
+  "updatedAt": "2026-12-17T13:10:00+03:00",
+  "sources": [
+    "https://t.me/s/rotov_saity",
+    "https://vk.ru/rotov_saity"
+  ],
+  "published": {
+    "telegram": [
+      {"date": "2026-12-09", "title": "Знакомство и закреп", "url": "https://t.me/rotov_saity/3", "viewsAtSnapshot": 2},
+      {"date": "2026-12-11", "title": "Как работает демо до оплаты", "url": "https://t.me/rotov_saity/5", "viewsAtSnapshot": 2},
+      {"date": "2026-12-15", "title": "Четыре ответа на первом сайте", "url": "https://t.me/rotov_saity/6", "viewsAtSnapshot": 1}
+    ],
+    "vk": [
+      {"date": "2026-12-15", "title": "Четыре ответа для сайта бизнеса", "url": "https://vk.ru/wall-244148369_4", "viewsAtSnapshot": null}
+    ]
+  },
+  "leadsAttributedToContent": null,
+  "note": "Неизвестные показатели не равны нулю; просмотры Telegram — счётчики отдельных постов"
+}
