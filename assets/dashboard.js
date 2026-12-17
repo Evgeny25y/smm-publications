@@ -40,5 +40,9 @@
     image.hidden = true;
     image.closest('figure').querySelector('figcaption').textContent = 'Превью недоступно. Файл можно открыть по ссылке выше.';
   }));
+  document.querySelectorAll('[data-open-revision]').forEach(link => link.addEventListener('click', () => {
+    view = 'revisions'; platform.value = ''; approval.value = ''; search.value = ''; filter();
+  }));
+  if (location.hash && document.getElementById(location.hash.slice(1))?.dataset.group === 'revisions') view = 'revisions';
   filter();
 })();
